@@ -1,0 +1,16 @@
+# Built files
+build/
+out/
+*.class
+
+# IDE files
+.idea/
+*.iml
+
+# Gradle
+.gradle/
+gradle/wrapper/gradle-wrapper.jar
+
+# OS files
+.DS_Store
+Thumbs.db

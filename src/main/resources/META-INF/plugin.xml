@@ -1,0 +1,48 @@
+<idea-plugin requireRestart="false">
+    <id>nl.wavestorm.wavestorm-jetbrains</id>
+    <name>Wavestorm Code</name>
+    <version>1.0.0</version>
+    <vendor email="contact@wavestorm.nl" url="https://wavestorm.nl">Wavestorm</vendor>
+
+    <description><![CDATA[
+        <p>
+            <strong>Wavestorm Code</strong> is a sleek, dark theme for JetBrains IDEs inspired by modern dark
+            design aesthetics. Featuring a near-black background with vibrant pink, purple, orange, and green
+            accent colors, it provides a comfortable coding experience with excellent readability.
+        </p>
+        <p>
+            Part of the <a href="https://wavestorm.nl">Wavestorm Code</a> theme family, available for
+            VS Code and JetBrains IDEs.
+        </p>
+        <p>
+            <strong>Features:</strong>
+        </p>
+        <ul>
+            <li>Deep dark background (#020204) for reduced eye strain</li>
+            <li>Pink accent colors for functions and primary actions</li>
+            <li>Purple keywords and attributes</li>
+            <li>Orange constants and class names</li>
+            <li>Green strings and headings</li>
+            <li>Comprehensive syntax highlighting for all major languages</li>
+            <li>Complete UI theme covering all IDE panels, dialogs, and controls</li>
+        </ul>
+    ]]></description>
+
+    <change-notes><![CDATA[
+        <p>1.0.0 — Initial release</p>
+        <ul>
+            <li>Complete dark theme for all JetBrains IDEs</li>
+            <li>Full editor color scheme with syntax highlighting</li>
+            <li>Comprehensive UI theme for all IDE components</li>
+        </ul>
+    ]]></change-notes>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="5f3a8b2e-7c4d-4e1f-a9b3-8d6c2f1e4a7b" path="/Wavestorm_Code.theme.json"/>
+    </extensions>
+
+    <product-descriptor code="WSTC" release-date="20240101" release-version="101"/>
+
+</idea-plugin>
